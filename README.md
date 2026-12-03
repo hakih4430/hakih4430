@@ -63,7 +63,7 @@
 
    <p> that is all for now! THANK YOU for reading this! :D </p>
    <p> I appreciate it ^_^ </p>
-   <p> sorry if I'm cringe ;-; </p>
+   <p> sorry if I'm cringe </p>
 
 <table>
   <tr>
