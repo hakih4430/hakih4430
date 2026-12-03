@@ -58,5 +58,8 @@
 
    <p> no! I do NOT support any of those! And also, they're really bad things. I'm not that kind of person. Trust me I am pretty chill, also there's more I didn't include because I wanted to write more about me. </p>
 
+   <h2> Hey, yes you. Important stuff is down there vvvv </h2>
+   <h4> If you want to interact with me, you can interact first, because I am a bit uncomfortable/embarrassed to socialise first, since I'm introverted. Thx! But I do spend time with my friends a lot and I'm comfortable around them, so you will see me be really energetic around my friends on any platform. If you feel a bit down because I sound boring or sad near with you, please no :( I'm not sad around anyone (unless it's a really bad person), please don't think I don't like you! Ok? :(( </h4>
+
    <p> that is all for now! THANK YOU for reading this! :D </p>
    <p> I appreciate it ^_^ </p>
