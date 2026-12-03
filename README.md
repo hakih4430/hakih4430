@@ -65,6 +65,6 @@
    <p> I appreciate it ^_^ </p>
 
 <p align="center">
-  <img src="your-custom-blinkie.gif" alt="my blinkie" />
+  <img src="blinkiesCafeXi.gif" alt="my blinkie" />
   <a href='https://blinkies.cafe' target='_blank'><img src='https://blinkies.cafe/b/display/blinkiesCafe-badge.gif' alt='blinkies.cafe | make your own blinkies!'></a>
 </p>
