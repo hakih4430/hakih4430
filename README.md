@@ -65,3 +65,7 @@
    <p> I appreciate it ^_^ </p>
 
 <img src="blinkiesCafe-Xi.gif" />
+<img src="blinkiesCafe-EF.gif" />
+<img src="blinkiesCafe-b8.gif" />
+<img src="blinkiesCafe-fH.gif" />
+<img src="blinkiesCafe-OH.gif" />
