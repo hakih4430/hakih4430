@@ -63,3 +63,7 @@
 
    <p> that is all for now! THANK YOU for reading this! :D </p>
    <p> I appreciate it ^_^ </p>
+
+<p align="center">
+  <img src="[https://example.com/your-animation.gif](https://tenor.com/en-GB/view/squiddo-lifesteal-lifesteal-smp-gif-41234462722362122)" alt="Demo animation" width="600" />
+</p>
