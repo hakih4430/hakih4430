@@ -62,10 +62,25 @@
    <h4> If you want to interact with me, you can interact first, because I am a bit uncomfortable/embarrassed to socialise first, since I'm introverted. Thx! But I do spend time with my friends a lot and I'm comfortable around them, so you will see me be really energetic around my friends on any platform. If you feel a bit down because I sound boring or sad near with you, please no :( I'm not sad around anyone (unless it's a really bad person), please don't think I don't like you! Ok? :(( </h4>
 
    <p> that is all for now! THANK YOU for reading this! :D </p>
-   <p> I appreciate it ^_^ </p>
+   <p> I appreciate it ^_^ </p>    
 
-<img src="blinkiesCafe-Xi.gif" />
-<img src="blinkiesCafe-EF.gif" />
-<img src="blinkiesCafe-b8.gif" />
-<img src="blinkiesCafe-fH.gif" />
-<img src="blinkiesCafe-OH.gif" />
+<table>
+  <tr>
+    <td align="center">
+      <img src="blinkiesCafe-Xi.gif" /> <br>
+      <img src="blinkiesCafe-EF.gif" /> <br>
+      <img src="blinkiesCafe-b8.gif" /> <br>
+      <img src="blinkiesCafe-fH.gif" /> <br>
+      <img src="blinkiesCafe-OH.gif" /> <br>
+      <img src="blinkiesCafe-GJ.gif" />
+    </td>
+    <td align="center">
+      <img src="blinkiesCafe-JP.gif" /> <br>
+      <img src="blinkiesCafe-X0.gif" /> <br>
+      <img src="blinkiesCafe-XU.gif" /> <br>
+      <img src="blinkiesCafe-Z1.gif" /> <br>
+      <img src="blinkiesCafe-oD.gif" /> <br>
+      <img src="blinkiesCafe-zr.gif" />
+    </td>
+  </tr>
+</table>
