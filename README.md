@@ -65,5 +65,6 @@
    <p> I appreciate it ^_^ </p>
 
 <p align="center">
-  <img src="[https://example.com/your-animation.gif](https://tenor.com/en-GB/view/squiddo-lifesteal-lifesteal-smp-gif-41234462722362122)" alt="Demo animation" width="600" />
+  <img src="your-custom-blinkie.gif" alt="my blinkie" />
+  <a href='https://blinkies.cafe' target='_blank'><img src='https://blinkies.cafe/b/display/blinkiesCafe-badge.gif' alt='blinkies.cafe | make your own blinkies!'></a>
 </p>
