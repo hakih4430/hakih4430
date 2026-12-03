@@ -1,16 +1,62 @@
-## Hi there 👋
+<div align="center">
+  <h1> Information about me </h1>  <!-- Huge -->
+  
+</div>
 
-<!--
-**hakih4430/hakih4430** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<!-- Paragraph -->
 
-Here are some ideas to get you started:
+  <p> hi, you can call me hakih. </p>
+  <p> I prefer he/him, but I don't really mind any pronouns </p>
+  <p> I'm pansexual! And I have a girlfriend yippee!!</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<h3> fandoms I know! : </h3>
+  <ul>
+    <li> Fundamental Paper Education </li>
+    <li> Unstable Universe </li>
+    <li> Lifesteal SMP </li>
+    <li> Shining False Paradise </li>
+    <li> Genshin Impact </li>
+    <li> Doki Doki Literature Club </li>
+    <li> Roblox? </li>
+    <li> Murder Drones </li>
+    <li> Cookie Run Kingdom </li>
+    <li> Dream Game/Frozen Soul </li>
+    <li> ENA </li>
+    <li> Futurama </li>
+    <li> Happy Tree Friends </li>
+    <li> Kimetsu No Yaiba (Demon Slayer) </li>
+   </ul>
+
+   <p> I also REALLY like drawing! AND making animations and stories/lore for my characters </p>
+   <p> I also enjoy playing Minecraft, Roblox, Geometry Dash, Genshin Impact, Cookie Run Kingdom and Cookie Run Ovenbreak </p>
+   <p> my favourite youtubers are: Squiddo, Doni Bobes, ParrotX2, SpokeIsHere, PrinceZam, Cherrybby!!! :] </p>
+   <p> I like the aesthetic frutiger aero, it gives off like the clean and neat vibe, but also it's to do with technology and nature! I think it's super cool!!! </p>
+   <p> I like listening to music! I just listen to whatever I like, but my most favourite styles are: breakcore, rock, nightcore, hyperpop </p>
+   <p> I have multiple favourite songs: Somewhere by 5L,  Avalanche by Creo, Test Me by Slushii & Dion Timmer, there's many more but I'm kinda lazy to list them
+
+     
+<!-- DNI if these apply: -->
+<h2> VERY very big NO NO'S. : </h2>
+  <h3> absolutely do NOT interact with me if you support/be : </h3>
+   <ul>
+     <li> Tr mp </li>
+     <li> homophobic </li>
+     <li> hate speech </li>
+     <li> racist or xenophobic </li>
+     <li> sexist or misogynistic </li>
+     <li> transphobic </li>
+     <li> ableism </li>
+     <li> cyber bullying </li>
+     <li> doxxing </li>
+     <li> art theft </li>
+     <li> ship-shaming </li>
+     <li> scamming </li>
+     <li> fascism </li>
+     <li> animal cruelty </li>
+     
+   </ul>
+
+   <p> no! I do NOT support any of those! And also, they're really bad things. I'm not that kind of person. Trust me I am pretty chill, also there's more I didn't include because I wanted to write more about me. </p>
+
+   <p> that is all for now! THANK YOU for reading this! :D </p>
+   <p> I appreciate it ^_^ </p>
