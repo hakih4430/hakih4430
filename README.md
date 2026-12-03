@@ -64,7 +64,4 @@
    <p> that is all for now! THANK YOU for reading this! :D </p>
    <p> I appreciate it ^_^ </p>
 
-<p align="center">
-  <img src="blinkiesCafeXi.gif" alt="my blinkie" />
-  <a href='https://blinkies.cafe' target='_blank'><img src='https://blinkies.cafe/b/display/blinkiesCafe-badge.gif' alt='blinkies.cafe | make your own blinkies!'></a>
-</p>
+
