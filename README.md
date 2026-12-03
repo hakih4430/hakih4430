@@ -64,4 +64,4 @@
    <p> that is all for now! THANK YOU for reading this! :D </p>
    <p> I appreciate it ^_^ </p>
 
-
+<img src="blinkiesCafe-Xi.gif" />
